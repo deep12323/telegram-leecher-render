@@ -1,0 +1,17 @@
+{
+  "stream_upload": "Media",
+  "split_video": "Split Videos",
+  "is_split": true,
+  "convert_video": true,
+  "convert_video_label": "Yes",
+  "video_out": "mp4",
+  "convert_quality": false,
+  "convert_quality_label": "Low",
+  "caption": "Monospace",
+  "caption_tag": "code",
+  "prefix": "",
+  "suffix": "",
+  "custom_name": "",
+  "zip_pswd": "",
+  "unzip_pswd": ""
+}
